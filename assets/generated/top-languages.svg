@@ -30,7 +30,7 @@
   <circle cx="208" cy="112" r="5" fill="#f1e05a"/>
   <text x="222" y="116" class="muted">JavaScript 2.13%</text>
   <circle cx="28" cy="136" r="5" fill="#fcb32c"/>
-  <text x="42" y="140" class="muted">MDX 1.27%</text>
+  <text x="42" y="140" class="muted">MDX 1.26%</text>
   <circle cx="208" cy="136" r="5" fill="#dea584"/>
   <text x="222" y="140" class="muted">Rust 0.98%</text>
 </svg>
