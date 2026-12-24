@@ -33,7 +33,7 @@ Brokerage statements for tokenized stocks on Solana. Rebuilds FIFO, LIFO and HIF
 
 **[lumenmarc](https://github.com/vaibhav0xq/lumenmarc)** · [live](https://lumenmarc.netlify.app) · TypeScript, viem, Chainlink
 
-Price and authenticity checks for Coinbase tokenized stocks on Base. Fake tokens pass official factory check, so it trusts only pinned addresses. Chainlink prices stop when US markets close, so every reading says how old its price is.
+Price and authenticity checks for Coinbase tokenized stocks on Base. Fake tokens pass official factory check, so it trusts only pinned addresses. Chainlink prices stop on weekends and US holidays, so every reading says how old its price is.
 
 **[suho-on-giwa](https://github.com/vaibhav0xq/suho-on-giwa)** · [live](https://www.thesuho.xyz) · Solidity, Hardhat, Next.js
 
